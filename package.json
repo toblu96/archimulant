@@ -23,7 +23,7 @@
     "@vue-flow/core": "^1.48.2",
     "better-auth": "^1.7.29",
     "evlog": "^2.37.1",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "zod": "^4.6.7"
   },
