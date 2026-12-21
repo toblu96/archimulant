@@ -19,22 +19,22 @@
   "dependencies": {
     "@dagrejs/dagre": "^3.1.5",
     "@nuxt/content": "^3.17.0",
-    "@nuxt/ui": "^4.13.2",
+    "@nuxt/ui": "^4.13.3",
     "@vue-flow/core": "^1.48.2",
-    "better-auth": "^1.7.30",
-    "evlog": "^2.40.1",
+    "better-auth": "^1.7.31",
+    "evlog": "^2.41.0",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@iconify-json/simple-icons": "^1.2.106",
-    "@iconify-json/tabler": "^1.2.50",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/tabler": "^1.2.53",
     "@nuxt/eslint": "^1.17.0",
     "@types/node": "^25.9.13",
     "eslint": "^10.17.0",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.3"
   },
   "packageManager": "pnpm@11.29.1"
 }
